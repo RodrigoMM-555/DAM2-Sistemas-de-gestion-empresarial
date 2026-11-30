@@ -18,7 +18,7 @@ Con vosotros cuantas horas tengo de examen?
 Efectivamente el objetivo es construir UN SSGG
 Identificación dee SSGG
 Tipos de licencias
-Tipos de instlaación
+Tipos de instalación
 Instalador
 Trabajos núcleo y módulos
 Introdujimos un archivo config.php
@@ -55,7 +55,6 @@ Aprendimos C++
 Continuamos con C++ - OpenCV para dibujar en C++ - OPenMP para calculo multinucleo
 Transformer personalizado
 Creamos nuestro propio sistema de embeddings
-
 Comunicacion rudimentaria
 Cliente y servidor chat
 Servidor web propio en C
