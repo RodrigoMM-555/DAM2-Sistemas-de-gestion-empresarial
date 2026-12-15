@@ -1,0 +1,6 @@
+.venv/
+.venv-rag/
+herramientas/
+recursos/003-modelos/
+recursos/004-rag/
+__pycache__/
