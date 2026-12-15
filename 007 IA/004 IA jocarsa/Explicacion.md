@@ -12,7 +12,7 @@ QyA:
 RAG:
 - Es como el manual de la empresa
 
-Normalemtne cuando se pregunta se va primero al amnual y luego al QyA
+Normalemtne cuando se pregunta se va primero al manual y luego al QyA
 
 Ahora msimo en calse caudno hablamos de entrenar habalamos de afinar (fine tuning) porque entrenar una IA desde cero es demasiado costoso.
 Requiere un monton de ram, un monton de CPU/GPU y un montond e tiempo.
