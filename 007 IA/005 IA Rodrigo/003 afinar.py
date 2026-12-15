@@ -17,7 +17,9 @@ os.environ["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"
 
 import torch
 
-from datasets import Dataset, concatenate_datasets
+from collections import Counter
+
+from datasets import Dataset, DatasetDict, concatenate_datasets
 
 from huggingface_hub import snapshot_download
 
@@ -27,6 +29,7 @@ from transformers import (
     BitsAndBytesConfig,
     TrainingArguments,
     Trainer,
+    EarlyStoppingCallback,
     set_seed
 )
 
@@ -119,6 +122,21 @@ PERFILES = [
         "acumulacion": 2,
         "learning_rate": 3e-4,
         "memorizar": True
+    },
+    {
+        # Para el dataset ampliado de 002 qa.py (reformulaciones,
+        # preguntas sin respuesta, ejemplos RAG y conversaciones).
+        # Contexto 2048 porque los ejemplos RAG son largos. Rank alto
+        # para que quepan muchos datos; learning rate moderado y
+        # parada temprana: se queda con la mejor época según la
+        # pérdida sobre preguntas que el modelo no ha visto.
+        "nombre": "Máxima calidad (dataset ampliado; usar con Qwen3-4B o Qwen3-8B)",
+        "epochs": 6,
+        "contexto": 2048,
+        "rank": 64,
+        "acumulacion": 16,
+        "learning_rate": 1e-4,
+        "early_stopping": 2
     }
 ]
 
@@ -248,6 +266,46 @@ def comprobar_sistema():
 # CARGAR DATASET JSONL
 # ============================================================
 
+def registro_a_mensajes(dato):
+    """
+    Convierte una línea del JSONL en una conversación.
+
+    Acepta los dos formatos que genera 002 qa.py:
+      - {"question": ..., "answer": ...}
+      - {"messages": [{"role": ..., "content": ...}, ...]}
+    Si no trae mensaje de sistema se usa SYSTEM_PROMPT.
+    """
+
+    if "messages" in dato:
+
+        mensajes = [
+            {
+                "role": str(m["role"]),
+                "content": str(m["content"]).strip()
+            }
+            for m in dato["messages"]
+        ]
+
+    else:
+
+        mensajes = [
+            {"role": "user", "content": dato["question"].strip()},
+            {"role": "assistant", "content": dato["answer"].strip()}
+        ]
+
+    if (
+        not mensajes
+        or mensajes[-1]["role"] != "assistant"
+        or any(not m["content"] for m in mensajes)
+    ):
+        raise ValueError("Conversación vacía o sin respuesta final")
+
+    if mensajes[0]["role"] != "system":
+        mensajes.insert(0, {"role": "system", "content": SYSTEM_PROMPT})
+
+    return mensajes
+
+
 def cargar_dataset():
 
     titulo("CARGANDO DATASET")
@@ -275,14 +333,13 @@ def cargar_dataset():
 
                     dato = json.loads(linea)
 
-                    pregunta = dato["question"].strip()
-                    respuesta = dato["answer"].strip()
-
-                    if not pregunta or not respuesta:
-                        continue
+                    mensajes = registro_a_mensajes(dato)
 
                     clave = " ".join(
-                        pregunta.lower().split()
+                        json.dumps(
+                            mensajes[1:],
+                            ensure_ascii=False
+                        ).lower().split()
                     )
 
                     if clave in existentes:
@@ -291,15 +348,17 @@ def cargar_dataset():
                     existentes.add(clave)
 
                     registros.append({
-                        "question": pregunta,
-                        "answer": respuesta
+                        "messages": mensajes,
+                        "tipo": dato.get("tipo", "base"),
+                        "eval": bool(dato.get("eval", False))
                     })
 
                 except (
                     json.JSONDecodeError,
                     KeyError,
                     AttributeError,
-                    TypeError
+                    TypeError,
+                    ValueError
                 ):
 
                     print(
@@ -309,12 +368,17 @@ def cargar_dataset():
     if len(registros) < 10:
 
         raise RuntimeError(
-            "Se necesitan al menos 10 preguntas válidas."
+            "Se necesitan al menos 10 ejemplos válidos."
         )
 
     random.Random(SEMILLA).shuffle(registros)
 
-    print(f"Preguntas válidas: {len(registros):,}")
+    print(f"Ejemplos válidos: {len(registros):,}")
+
+    for tipo, cantidad in sorted(
+        Counter(r["tipo"] for r in registros).items()
+    ):
+        print(f"  {tipo:20s} {cantidad:6,}")
 
     return registros
 
@@ -354,6 +418,7 @@ def preparar_dataset(registros, tokenizer, contexto, es_qwen3):
     titulo("TOKENIZANDO DATASET")
 
     ejemplos = []
+    evaluacion = []
     descartados = 0
 
     opciones = {}
@@ -363,31 +428,19 @@ def preparar_dataset(registros, tokenizer, contexto, es_qwen3):
 
     for registro in registros:
 
-        mensajes = [
-            {
-                "role": "system",
-                "content": SYSTEM_PROMPT
-            },
-            {
-                "role": "user",
-                "content": registro["question"]
-            }
-        ]
+        mensajes = registro["messages"]
 
+        # Se entrena solo la última respuesta: el prompt es
+        # todo lo anterior (sistema, contexto RAG, turnos previos).
         prompt = tokenizer.apply_chat_template(
-            mensajes,
+            mensajes[:-1],
             tokenize=False,
             add_generation_prompt=True,
             **opciones
         )
 
         completo = tokenizer.apply_chat_template(
-            mensajes + [
-                {
-                    "role": "assistant",
-                    "content": registro["answer"]
-                }
-            ],
+            mensajes,
             tokenize=False,
             add_generation_prompt=False,
             **opciones
@@ -399,7 +452,7 @@ def preparar_dataset(registros, tokenizer, contexto, es_qwen3):
 
             completo = (
                 prompt
-                + registro["answer"]
+                + mensajes[-1]["content"]
                 + tokenizer.eos_token
                 + "\n"
             )
@@ -440,13 +493,18 @@ def preparar_dataset(registros, tokenizer, contexto, es_qwen3):
             descartados += 1
             continue
 
-        ejemplos.append({
+        ejemplo = {
             "input_ids": input_ids,
             "attention_mask": [1] * len(input_ids),
             "labels": labels
-        })
+        }
 
-    print(f"Ejemplos utilizables: {len(ejemplos):,}")
+        if registro["eval"]:
+            evaluacion.append(ejemplo)
+        else:
+            ejemplos.append(ejemplo)
+
+    print(f"Ejemplos utilizables: {len(ejemplos) + len(evaluacion):,}")
     print(f"Descartados por longitud/formato: {descartados:,}")
 
     if len(ejemplos) < 10:
@@ -455,12 +513,25 @@ def preparar_dataset(registros, tokenizer, contexto, es_qwen3):
             "Dataset insuficiente. Aumenta el contexto."
         )
 
-    dataset = Dataset.from_list(ejemplos)
+    if len(evaluacion) >= 10:
 
-    division = dataset.train_test_split(
-        test_size=0.1,
-        seed=SEMILLA
-    )
+        # 002 qa.py marca con "eval" reformulaciones que el modelo
+        # no ve al entrenar: la pérdida de validación mide si ha
+        # aprendido el dato y no solo la frase exacta.
+        division = DatasetDict({
+            "train": Dataset.from_list(ejemplos),
+            "test": Dataset.from_list(evaluacion)
+        })
+
+    else:
+
+        # Dataset antiguo sin marcas: reparto aleatorio.
+        division = Dataset.from_list(
+            ejemplos + evaluacion
+        ).train_test_split(
+            test_size=0.1,
+            seed=SEMILLA
+        )
 
     print(f"Entrenamiento: {len(division['train']):,}")
     print(f"Validación: {len(division['test']):,}")
@@ -685,7 +756,16 @@ def entrenar(
         train_dataset=dataset["train"],
         eval_dataset=dataset["test"],
         data_collator=crear_collator(tokenizer),
-        processing_class=tokenizer
+        processing_class=tokenizer,
+        callbacks=(
+            [
+                EarlyStoppingCallback(
+                    early_stopping_patience=perfil["early_stopping"]
+                )
+            ]
+            if perfil.get("early_stopping")
+            else None
+        )
     )
 
     ultimo_checkpoint = None
@@ -702,9 +782,20 @@ def entrenar(
             f"Reanudando desde: {ultimo_checkpoint}"
         )
 
-    resultado = trainer.train(
-        resume_from_checkpoint=ultimo_checkpoint
-    )
+    try:
+
+        resultado = trainer.train(
+            resume_from_checkpoint=ultimo_checkpoint
+        )
+
+    except torch.cuda.OutOfMemoryError as error:
+
+        raise RuntimeError(
+            "La GPU se ha quedado sin memoria (VRAM). Cierra otros "
+            "programas que usen la gráfica o elige un modelo más "
+            "pequeño (por ejemplo Qwen3-4B en vez de Qwen3-8B). Los "
+            "checkpoints ya guardados se conservan."
+        ) from error
 
     trainer.save_model(str(adaptador))
 
@@ -948,6 +1039,29 @@ def cuantizar(
 # CREAR MODELO DE OLLAMA
 # ============================================================
 
+# Plantilla de chat de Qwen (ChatML) sin razonamiento, igual que
+# en el entrenamiento (enable_thinking=False). Sin ella Ollama usa
+# "{{ .Prompt }}": ignora el system y los mensajes anteriores.
+
+PLANTILLA_CHATML = """{{- if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{ end }}
+{{- range $i, $_ := .Messages }}
+{{- $last := eq (len (slice $.Messages $i)) 1 }}
+{{- if eq .Role "user" }}<|im_start|>user
+{{ .Content }}<|im_end|>
+{{ else if eq .Role "assistant" }}<|im_start|>assistant
+{{ .Content }}{{ if not $last }}<|im_end|>
+{{ end }}
+{{- end }}
+{{- if and (ne .Role "assistant") $last }}<|im_start|>assistant
+<think>
+
+</think>
+
+{{ end }}
+{{- end }}"""
+
 def importar_ollama(gguf, carpeta, nombre):
 
     titulo("IMPORTANDO MODELO EN OLLAMA")
@@ -960,6 +1074,10 @@ PARAMETER temperature 0.2
 PARAMETER top_p 0.9
 PARAMETER num_ctx 4096
 PARAMETER repeat_penalty 1.05
+PARAMETER stop <|im_end|>
+PARAMETER stop <|im_start|>
+
+TEMPLATE """{PLANTILLA_CHATML}"""
 
 SYSTEM """
 {SYSTEM_PROMPT}
@@ -1024,19 +1142,19 @@ def main():
     modelo_hf = seleccionar(
         "SELECCIONA EL MODELO QWEN",
         MODELOS,
-        defecto=2
+        defecto=MODELOS.index("Qwen/Qwen3-4B") + 1
     )
 
     perfil = seleccionar(
         "SELECCIONA EL PERFIL DE ENTRENAMIENTO",
         PERFILES,
-        defecto=2
+        defecto=len(PERFILES)
     )
 
     tipo_cuantizacion = seleccionar(
         "SELECCIONA LA CUANTIZACIÓN FINAL",
         CUANTIZACIONES,
-        defecto=1
+        defecto=CUANTIZACIONES.index("Q5_K_M") + 1
     )
 
     nombre = input(
@@ -1110,7 +1228,7 @@ def main():
     print(f"Épocas: {perfil['epochs']}")
     print(f"Contexto: {perfil['contexto']}")
     print(f"LoRA rank: {perfil['rank']}")
-    print(f"Preguntas: {len(registros):,}")
+    print(f"Ejemplos: {len(registros):,}")
     print(f"Cuantización: {tipo_cuantizacion}")
     print(f"Modelo Ollama: {nombre}")
     print(f"Destino: {carpeta}")

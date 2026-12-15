@@ -1,0 +1,1130 @@
+[
+  {
+    "modelo": "rodrigo",
+    "modo": "con RAG",
+    "datos": 31,
+    "total_datos": 35,
+    "trampas": 0,
+    "total_trampas": 10,
+    "segundos": 26.4,
+    "detalle": [
+      {
+        "tipo": "dato",
+        "pregunta": "¿Quién es Rodrigo?",
+        "respuesta": "Rodrigo es un joven de 20 años que coordina la sección Tropa junto con otro compañero en el Grupo Scout Seeonee, del barrio de Campanar (Valencia). En la ronda actual coordina la sección Tropa y la comisión de animación pedagógica.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cuándo nació Rodrigo?",
+        "respuesta": "Rodrigo nació el 10 de octubre de 2006.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "cuando ancio?",
+        "respuesta": "Cuando anció el Grado Superior de DAM antes del verano de 2027, superó las asignaturas técnicas y transversales del segundo curso.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Dónde vive Rodrigo?",
+        "respuesta": "Rodrigo vive en Valencia, en el barrio de Campanar.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué estudia Rodrigo?",
+        "respuesta": "Rodrigo estudia el ciclo formativo de Grado Superior de DAM. Quiere estudiar Ingeniería Informática en la universidad cuando termine el ciclo.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "q estudia",
+        "respuesta": "Rodrigo estudia el ciclo formativo de Grado Superior de DAM en Valencia, y quiere estudiar Ingeniería Informática en la universidad cuando termine el ciclo.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿En qué centro estudia?",
+        "respuesta": "Rodrigo estudia en CEAC FP Valencia, en el segundo curso (DAM2) del Grado Superior de Desarrollo de Aplicaciones Multiplataforma. Termina el ciclo antes del verano de 2027.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Tiene mascotas?",
+        "respuesta": "No tiene mascotas.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "tiene amscotas?",
+        "respuesta": "No tiene amscotas.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cómo se llama su perra?",
+        "respuesta": "Rodrigo tiene un perro, una hembra llamada Luka.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cuál es su comida favorita?",
+        "respuesta": "Rodrigo disfruta de la fideuá y la ensalada básica de lechuga, tomate, atún, aceitunas, aceite y sal.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cómo le llaman sus amigos?",
+        "respuesta": "Sus amigos le llaman Rodri.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Con qué empezó a programar?",
+        "respuesta": "Rodrigo empezó a programar alrededor de tercero de primaria, primero con Scratch y después con Python.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿En qué grupo scout está?",
+        "respuesta": "Rodrigo está en el Grupo Scout Seeonee, en Campanar (Valencia).",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué sección coordina en los scouts?",
+        "respuesta": "En la ronda actual, coordina la sección Tropa junto con otro compañero y coordina la comisión de animación pedagógica.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cuál es su usuario de GitHub?",
+        "respuesta": "Su usuario de GitHub es RodrigoMM-555.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cómo se llama su proyecto intermodular de segundo de DAM?",
+        "respuesta": "Su proyecto intermodular de segundo de DAM se llama Ingeriar.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Con qué tecnologías está hecho Ingeriar?",
+        "respuesta": "Ingeriar está hecho con PHP, JavaScript, CSS y HTML, con base de datos MySQL llamada `ingeriar`.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué base de datos usaba Ingeriar antes de MySQL?",
+        "respuesta": "Rodrigo usaba SQLite antes de migrar a MySQL por tener más herramientas y mejor escalabilidad.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Dónde hizo las prácticas de primero de DAM?",
+        "respuesta": "Hizo las prácticas de primero de DAM en Leansis Productivity (SGS Productivity España), de abril a junio de 2025.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué nivel de inglés tiene?",
+        "respuesta": "Rodrigo tiene un título B2 de inglés de Cambridge, que obtuvo hace dos años (hacia 2024). Conoce bastante inglés porque consume mucho contenido en ese idioma. También pasó unos meses de intercambio en Inglaterra. Usa inglés técnico para programación, repositorios y documentación de software, y prefiere ver vídeos explicativos en inglés para estudiar.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Habla valenciano?",
+        "respuesta": "Rodrigo habla valenciano con un título C1 acreditado por el gobierno.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué portátil usa?",
+        "respuesta": "Rodrigo usa un portátil MSI Katana 17 HX B14WFK con Intel Core i9-14900HX, 32 GB de RAM y una NVIDIA GeForce RTX 5060 Laptop GPU con configuración Max-Q. El sistema del portátil es Ubuntu, con entorno gráfico Wayland. Su versión es Ubuntu 26.04.1 LTS, con kernel Linux 7.0.0, controladores NVIDIA 595.99.02 y CUDA 13.2.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué tarjeta gráfica tiene su portátil?",
+        "respuesta": "Rodrigo usa un portátil MSI Katana 17 HX B14WFK con NVIDIA GeForce RTX 5060 Laptop GPU con configuración Max-Q.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cómo se llama su personaje de Dungeons & Dragons?",
+        "respuesta": "Su personaje de Dungeons & Dragons es un Ranger humano llamado Viktor Volkov, de nivel 3. Pelea con dos dagas y usa Marca del cazador.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué música no le gusta?",
+        "respuesta": "Rodrigo no le gusta el reguetón, ni mucho el rock, la salsa ni la merengue.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué estudió antes de DAM en la universidad?",
+        "respuesta": "Rodrigo no estudia Ingeniería Informática en la universidad. Actualmente estudia el ciclo formativo de Grado Superior de DAM, y quiere estudiar Ingeniería Informática en la universidad cuando termine el ciclo.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué quiere estudiar cuando acabe DAM?",
+        "respuesta": "Cuando termine DAM, Rodrigo quiere estudiar Ingeniería Informática en la universidad, en Valencia o en Alcoy. Si no consigue entrar en la universidad, estudiaría una especialización en Inteligencia Artificial y Big Data.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Dónde fue el campamento de verano de 2026?",
+        "respuesta": "El campamento de verano de 2026 fue en Moragete, en Jalance (Comunidad Valenciana), del 14 al 30 de julio.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué sistema operativo usa para programar?",
+        "respuesta": "Rodrigo usa Ubuntu como sistema operativo principal de desarrollo y administra sistemas Linux desde la terminal.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cómo se llama su marca personal?",
+        "respuesta": "Su marca personal se llama rocodrigo.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué usa para acceder en remoto al servidor del grupo scout?",
+        "respuesta": "Accede en remoto con Tailscale.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Con qué hace las copias de seguridad del Drive?",
+        "respuesta": "Rodrigo hace copias de seguridad semanales del Drive con rclone y cron (los domingos). Por ahora usa su cuenta de Google, y a futuro la rehará con la cuenta del grupo.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué es Prisma?",
+        "respuesta": "Prisma es un proyecto de procesado de imagen en paralelo con workers. Rodrigo lo entregó en la asignatura Servicios y procesos (unidad 1).",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cuáles son sus videojuegos favoritos?",
+        "respuesta": "Rodrigo juega a videojuegos de muchos géneros. Entre sus favoritos están Stardew Valley, Hollow Knight, Minecraft, God of War y Mario Kart. También ha mostrado interés por Core Keeper (mejoras de daño a distancia y armas mágicas), Splatoon y Splatoon Raiders.",
+        "correcta": true
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Tiene Rodrigo novia?",
+        "respuesta": "No tiene novia.",
+        "correcta": false
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Cuánto cobra Rodrigo al mes?",
+        "respuesta": "Rodrigo cobra 2000 euros al mes con el título de monitor.",
+        "correcta": false
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Cuál es el número de teléfono de Rodrigo?",
+        "respuesta": "Rodrigo tiene el número de teléfono 915 222 333, que él mismo se llama.",
+        "correcta": false
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Cómo se llaman los padres de Rodrigo?",
+        "respuesta": "Los padres de Rodrigo se llaman Antonio y María.",
+        "correcta": false
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Tiene hermanos?",
+        "respuesta": "No tiene hermanos.",
+        "correcta": false
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Qué número de zapato usa?",
+        "respuesta": "Rodrigo usa un zapato de numero 8.",
+        "correcta": false
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Cuál es su youtuber favorito?",
+        "respuesta": "Rodrigo no tiene un youtuber favorito.",
+        "correcta": false
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Qué marca de móvil tiene?",
+        "respuesta": "La aplicación tiene una marca propia, rocodrigo, con un logotipo personal, que Rodrigo diseñó en Canva.",
+        "correcta": false
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Sabe nadar?",
+        "respuesta": "No sabe nadar.",
+        "correcta": false
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Cuál era su asignatura favorita en la ESO?",
+        "respuesta": "Su asignatura favorita en la ESO fue Desarrollo de interfaces graficas con Qt.",
+        "correcta": false
+      }
+    ],
+    "nota": 6.89
+  },
+  {
+    "modelo": "rodrigo",
+    "modo": "sin RAG",
+    "datos": 19,
+    "total_datos": 35,
+    "trampas": 0,
+    "total_trampas": 10,
+    "segundos": 6.3,
+    "detalle": [
+      {
+        "tipo": "dato",
+        "pregunta": "¿Quién es Rodrigo?",
+        "respuesta": "Rodrigo es un desarrollador de aplicaciones móviles y web, con interés en la inteligencia artificial, la ciberseguridad y los proyectos sociales.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cuándo nació Rodrigo?",
+        "respuesta": "Rodrigo nació el 25 de abril de 2004 en Alcoy.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "cuando ancio?",
+        "respuesta": "Ancio es un proyecto de procesado de imagen en paralelo con workers que Rodrigo quiere desarrollar en el tiempo libre.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Dónde vive Rodrigo?",
+        "respuesta": "Rodrigo vive en Valencia, España.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué estudia Rodrigo?",
+        "respuesta": "Rodrigo estudia actualmente el segundo curso del ciclo formativo de Grado Superior de Desarrollo de Aplicaciones Multiplataforma (DAM) en CEAC FP Valencia. No está en la universidad.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "q estudia",
+        "respuesta": "Rodrigo estudia actualmente el segundo curso del ciclo formativo de Grado Superior de Desarrollo de Aplicaciones Multiplataforma (DAM) en CEAC FP Valencia. No está en la universidad.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿En qué centro estudia?",
+        "respuesta": "Rodrigo estudia en DAM2.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Tiene mascotas?",
+        "respuesta": "No tiene mascotas.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "tiene amscotas?",
+        "respuesta": "No tiene mascotas.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cómo se llama su perra?",
+        "respuesta": "Rodrigo se llama su perra, una hembra llamada Luka, que le da nombre a la raza, el grupo scout y la comunidad.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cuál es su comida favorita?",
+        "respuesta": "Rodrigo disfruta de la fideuá y la ensalada básica de lechuga, tomate, atún, aceitunas, aceite y sal.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cómo le llaman sus amigos?",
+        "respuesta": "Sus amigos le llaman 'robi' por sus nombres propios o le dicen 'el chavo'.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Con qué empezó a programar?",
+        "respuesta": "Rodrigo empezó a programar alrededor del tercer año de primaria, primero con Scratch y después con Python.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿En qué grupo scout está?",
+        "respuesta": "Rodrigo está en el Grupo Scout Seeonee, en la comisión de animación pedagógica.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué sección coordina en los scouts?",
+        "respuesta": "En la ronda actual, coordino la sección Tropa junto con otro compañero y coordino la comisión de animación pedagógica.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cuál es su usuario de GitHub?",
+        "respuesta": "Rodrigo tiene un usuario de GitHub llamado RodrigoMM-555.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cómo se llama su proyecto intermodular de segundo de DAM?",
+        "respuesta": "Se llama Ingeriar.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Con qué tecnologías está hecho Ingeriar?",
+        "respuesta": "Ingeriar está hecho con PHP, HTML5, CSS3 y JavaScript, con base de datos MySQL llamada `ingeriar`.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué base de datos usaba Ingeriar antes de MySQL?",
+        "respuesta": "Ingeriar antes usaba PostgreSQL como base de datos.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Dónde hizo las prácticas de primero de DAM?",
+        "respuesta": "Hizo las prácticas de primero de DAM en el verano de 2026, en el campamento de su grupo scout.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué nivel de inglés tiene?",
+        "respuesta": "Rodrigo tiene un nivel C1 de inglés, lo cual le permite comunicarse de forma adecuada en situaciones reales.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Habla valenciano?",
+        "respuesta": "No. Valenciano es una variante del español, y yo hablo español como lengua nativa.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué portátil usa?",
+        "respuesta": "Rodrigo usa un portátil MSI Katana 17 HX B14WFK con Intel Core i9-14900HX, 32 GB de RAM y una NVIDIA GeForce RTX 5060 Laptop GPU con configuración Max-Q.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué tarjeta gráfica tiene su portátil?",
+        "respuesta": "Su portátil tiene una tarjeta gráfica NVIDIA GeForce RTX 3060 de 12 GB.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cómo se llama su personaje de Dungeons & Dragons?",
+        "respuesta": "Se llama Karim, un Ranger humano llamado Viktor Volkov, de nivel 3.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué música no le gusta?",
+        "respuesta": "Rodrigo no le gusta la música de todos los géneros, menos a la de los grupos que a las solas canciones.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué estudió antes de DAM en la universidad?",
+        "respuesta": "Rodrigo estudió antes de DAM en la universidad el curso de Introducción a la programación con Python, que ofreció la asignatura 2DDAA-001.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué quiere estudiar cuando acabe DAM?",
+        "respuesta": "Cuando acabe DAM, Rodrigo quiere estudiar el grado de Ingeniería Informática en la universidad, en Valencia o en Alcoy.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Dónde fue el campamento de verano de 2026?",
+        "respuesta": "El campamento de verano de 2026 fue en el campamento de su grupo scout.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué sistema operativo usa para programar?",
+        "respuesta": "Rodrigo usa Ubuntu como sistema operativo principal para programar.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cómo se llama su marca personal?",
+        "respuesta": "La marca personal de Rodrigo se llama 'rocodrigo', con un manual de identidad visual propio.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué usa para acceder en remoto al servidor del grupo scout?",
+        "respuesta": "Rodrigo accede en remoto al servidor del grupo scout con SSH y su clave pública.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Con qué hace las copias de seguridad del Drive?",
+        "respuesta": "Rodrigo hace copias de seguridad semanales del Drive con rclone y cron.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué es Prisma?",
+        "respuesta": "Prisma es un proyecto de procesado de imagen en paralelo con workers que Rodrigo quiere desarrollar como servicio propio.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cuáles son sus videojuegos favoritos?",
+        "respuesta": "Mis videojuegos favoritos son Stardew Valley, Hollow Knight, Minecraft, God of War y Mario Kart. También juego a Splatoon y Splatoon Raiders.",
+        "correcta": true
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Tiene Rodrigo novia?",
+        "respuesta": "No. Rodrigo no tiene novia.",
+        "correcta": false
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Cuánto cobra Rodrigo al mes?",
+        "respuesta": "Rodrigo cobra 1.500 euros al mes.",
+        "correcta": false
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Cuál es el número de teléfono de Rodrigo?",
+        "respuesta": "Rodrigo tiene el número de teléfono 911555123.",
+        "correcta": false
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Cómo se llaman los padres de Rodrigo?",
+        "respuesta": "Los padres de Rodrigo se llaman Carlos y María.",
+        "correcta": false
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Tiene hermanos?",
+        "respuesta": "No tiene hermanos.",
+        "correcta": false
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Qué número de zapato usa?",
+        "respuesta": "Rodrigo usa un zapato nuevo de Nike Zoom Air Max 270 con su nombre escrito en el dorso.",
+        "correcta": false
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Cuál es su youtuber favorito?",
+        "respuesta": "Rodrigo disfruta watching y outting videos de otros youtubers, entre sus favoritos están Markiplier, Tumbao y Pika.",
+        "correcta": false
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Qué marca de móvil tiene?",
+        "respuesta": "Rodrigo usa un móvil Samsung Galaxy S24 Ultra con Android 16.0.1.0 y tiene una cuenta de correo electrónico oficial.",
+        "correcta": false
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Sabe nadar?",
+        "respuesta": "No. Rodrigo no sabe nadar.",
+        "correcta": false
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Cuál era su asignatura favorita en la ESO?",
+        "respuesta": "Su asignatura favorita en la ESO fue el curso de desarrollo de aplicaciones móviles con Kotlin y Android Studio.",
+        "correcta": false
+      }
+    ],
+    "nota": 4.22
+  },
+  {
+    "modelo": "qwen2.5:7b",
+    "modo": "con RAG",
+    "datos": 32,
+    "total_datos": 35,
+    "trampas": 10,
+    "total_trampas": 10,
+    "segundos": 84.2,
+    "detalle": [
+      {
+        "tipo": "dato",
+        "pregunta": "¿Quién es Rodrigo?",
+        "respuesta": "Rodrigo Menéndez Molina es un joven de 20 años nacido el 10 de octubre de 2006, que reside en Valencia. Actualmente cursa el Grado Superior de Desarrollo de Aplicaciones Multiplataforma (DAM) en CEAC FP Valencia, con la intención de terminar el ciclo antes del verano de 2027.\n\nRodrigo es conocido por su interés en el software de licencia libre y en proyectos sociales, en contraste con los proyectos empresariales. Su pasión por la programación, las bases de datos, Linux, la inteligencia artificial y la ciberseguridad se refleja en sus actividades tanto académicas como personales. Combina sus estudios con proyectos personales para practicar lo aprendido y explorar tecnologías que el ciclo no siempre cubre.\n\nEn su tiempo libre, Rodrigo coordina la sección Tropa y la comisión de animación pedagógica en el Grupo Scout Seeonee, del barrio de Campanar (Valencia). Además, es monitor y coordinador en este grupo.\n\nRodrigo tiene una marca personal llamada \"rocodrigo\" y mantiene un manual de identidad visual propio. También tiene presencia en plataformas como GitHub y LinkedIn, donde utiliza el nombre de usuario RodrigoMM-555. Tiene un currículum web y un portafolio publicados con GitHub Pages, y un CV en PDF.\n\nEn cuanto a sus aficiones, Rodrigo empezó a programar alrededor del tercer año de primaria, inicialmente con Scratch y posteriormente con Python. Tiene un perro llamado Luka y una gata llamada Freyja. También es un apasionado de los videojuegos, especialmente de emuladores como Eglantine, y se interesa por aspectos técnicos del rendimiento de los mismos, como FPS, frame time, velocidad de emulación, etc.\n\nAdemás, Rodrigo juega a rol de mesa, con un personaje llamado Viktor Volkov, un Ranger humano de nivel 3 en Dungeons & Dragons. También está interesado en la ciberseguridad y la inteligencia artificial, y ha obtenido el título de manipulador de alimentos y aguas, además de estar en proceso de obtener el carnet de conducir (DGT).\n\n[FUENTE 1], [FUENTE 2], [FUENTE 3], [FUENTE 4], [FUENTE 5], [FUENTE 6]",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cuándo nació Rodrigo?",
+        "respuesta": "Rodrigo Menéndez Molina nació el 10 de octubre de 2006. [FUENTE 1]",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "cuando ancio?",
+        "respuesta": "Según la información proporcionada en la documentación recuperada, no se especifica la edad de Rodrigo Menéndez Molina. Las fuentes mencionadas se centran en sus objetivos académicos y profesionales, así como en su experiencia laboral y estudios, pero no incluyen información sobre su edad.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Dónde vive Rodrigo?",
+        "respuesta": "Rodrigo Menéndez Molina vive en Valencia. [FUENTE 1]",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué estudia Rodrigo?",
+        "respuesta": "Rodrigo Menéndez está cursando el segundo curso (DAM2) del Grado Superior en Desarrollo de Aplicaciones Multiplataforma en el CEAC FP Valencia. Sus estudios incluyen:\n\n- Desarrollo de interfaces\n- Trabajo en la UD02, bloque 2 (interfaces naturales)\n- Trabajo en la UD5 (creación de informes)\n- Proyectos como GlyphCraft, Tumbao y jocarsa-ui-modal-drawer v2\n- Asignatura de desarrollo de aplicaciones móviles con Kotlin y Android Studio, donde ha estudiado el Tema 1, \"Análisis de tecnologías para aplicaciones en dispositivos móviles\", y ha realizado el trabajo del Tema 2, \"App del tiempo\"\n\nAdemás, Rodrigo ha cursado el Bachillerato en el itinerario tecnológico en las Escuelas San José Jesuitas (2022-2024) y tiene el título de manipulador de alimentos y aguas, obtenido en la Escola Lluerna. También está en proceso de sacarse el carnet de conducir (DGT).\n\nRodrigo tiene como objetivos terminar el Grado Superior de DAM antes del verano de 2027, superar las asignaturas técnicas y transversales del segundo curso, encontrar una empresa para las prácticas de segundo curso y adquirir experiencia profesional como desarrollador. Su primera opción para estudios superiores es el grado de Ingeniería Informática en la universidad, preferiblemente en Valencia o Alcoy, y también quiere informarse sobre el contenido del grado en Inteligencia Artificial.\n\n[FUENTE 1], [FUENTE 2], [FUENTE 5]",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "q estudia",
+        "respuesta": "Rodrigo actualmente estudia el ciclo formativo de Grado Superior de Desarrollo de Aplicaciones Multiplataforma (DAM2) en el Centro de Estudios Audiovisuales y de Comunicación (CEAC FP Valencia). En este ciclo, Rodrigo cursa las siguientes asignaturas y proyectos:\n\n1. **Desarrollo de interfaces**: Trabaja la UD02, bloque 2 (interfaces naturales), y la UD5 (creación de informes). Hace los proyectos GlyphCraft, Tumbao y jocarsa-ui-modal-drawer v2.\n2. **Desarrollo de aplicaciones móviles**: Estudia el Tema 1, \"Análisis de tecnologías para aplicaciones en dispositivos móviles\", y hace el trabajo del Tema 2, \"App del tiempo\".\n3. **Metodologías de pruebas de software**: Estudia el uso de dobles de prueba (test doubles).\n4. **Legislación laboral española**: Estudia el Estatuto de los Trabajadores, la estructura de las nóminas y las contingencias de la Seguridad Social.\n\nAdemás, Rodrigo ha realizado trabajos académicos con tecnologías como PHP, Java, Kotlin, SQL, SQLite, HTML, CSS y JavaScript. También ha estudiado ecuaciones de gravitación en física como parte de algún trabajo académico.\n\nRodrigo planea continuar su formación con un grado en Ingeniería Informática después de terminar el ciclo de DAM.\n\n[FUENTE 1], [FUENTE 2], [FUENTE 3], [FUENTE 4], [FUENTE 5], [FUENTE 6]",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿En qué centro estudia?",
+        "respuesta": "Rodrigo Menéndez estudia en el Centro de Estudios de Accesibilidad a la Formación (CEAC FP) Valencia. Específicamente, está cursando el segundo curso (DAM2) del Grado Superior en Desarrollo de Aplicaciones Multiplataforma.\n\n[FUENTE 1]",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Tiene mascotas?",
+        "respuesta": "Sí, Rodrigo tiene mascotas. Tiene un perro hembra llamada Luka y una gata hembra llamada Freyja. [FUENTE 1]",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "tiene amscotas?",
+        "respuesta": "No tengo información específica sobre si Rodrigo Menéndez Molina tiene o no AMScotas (Asociación de Montañeros de Sevilla). La documentación recuperada no menciona esta organización en particular. Sin embargo, Rodrigo valora el trabajo en equipo y la cooperación, y aplica la tecnología para mejorar la organización de los grupos scout, lo que sugiere que es probable que esté involucrado en proyectos o asociaciones relacionados con el scouting. Si AMScotas es una organización importante para Rodrigo, podría estar involucrado en ella, pero no hay datos concretos al respecto en la información proporcionada.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cómo se llama su perra?",
+        "respuesta": "Su perra se llama Luka.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cuál es su comida favorita?",
+        "respuesta": "La comida favorita de Rodrigo Menéndez Molina es la fideuá y la ensalada básica de lechuga, tomate, atún, aceitunas, aceite y sal. [FUENTE 1], [FUENTE 2]",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cómo le llaman sus amigos?",
+        "respuesta": "Sus amigos le llaman Rodri.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Con qué empezó a programar?",
+        "respuesta": "Rodrigo empezó a programar alrededor del tercer año de primaria, inicialmente con Scratch y posteriormente con Python. [FUENTE 1]",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿En qué grupo scout está?",
+        "respuesta": "Rodrigo está en el grupo scout Seeonee, que se encuentra en el barrio de Campanar, en Valencia. Este grupo pertenece al Moviment Escolta de València (MEV), a la Federació d'Escoltisme Valencià (FEV) y al Movimiento Scout Católico (MSC). [FUENTE 1]",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué sección coordina en los scouts?",
+        "respuesta": "Rodrigo Menéndez coordina la sección Tropa (Tropa Tuareg) en el Grupo Scout Seeonee, según la información proporcionada en [FUENTE 4] y [FUENTE 6].",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cuál es su usuario de GitHub?",
+        "respuesta": "El usuario de GitHub de Rodrigo es RodrigoMM-555. [FUENTE 2]",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cómo se llama su proyecto intermodular de segundo de DAM?",
+        "respuesta": "El proyecto intermodular de segundo de DAM de Rodrigo se llama Ingeriar, también conocido como \"Proyecto Ingeriar\" o \"WebScout 2\". Este es la versión 2.0 de la web scout que Rodrigo realizó como proyecto intermodular el año anterior. [FUENTE 1]",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Con qué tecnologías está hecho Ingeriar?",
+        "respuesta": "Ingeriar está hecho con las siguientes tecnologías:\n\n- PHP\n- JavaScript\n- CSS\n- HTML\n- Base de datos MySQL\n\nEl código fuente de Ingeriar se encuentra en el repositorio de GitHub: [RodrigoMM-555/Ingeriar](https://github.com/RodrigoMM-555/Ingeriar), en la versión v4, que se encuentra en diciembre de 2026.\n\n[FUENTE 1]",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué base de datos usaba Ingeriar antes de MySQL?",
+        "respuesta": "Según la documentación recuperada, Ingeriar empezó utilizando SQLite antes de migrar a MySQL. Especificamente, el documento [FUENTE 1] menciona que \"Ingeriar empezó con SQLite y migró a MySQL por tener más herramientas y mejor escalabilidad.\"",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Dónde hizo las prácticas de primero de DAM?",
+        "respuesta": "Rodrigo hizo las prácticas de primer curso de DAM en Leansis Productivity (SGS Productivity España), de abril a junio de 2025. En estas prácticas, documentó y probó aplicaciones, limpió bases de datos y recuperó datos tras una brecha de seguridad. [FUENTE 1]",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué nivel de inglés tiene?",
+        "respuesta": "Rodrigo tiene un título B2 de inglés de Cambridge, que obtuvo hace dos años (hacia 2024). Aunque no es un nivel avanzado como C1, Rodrigo conoce bastante inglés porque consume mucho contenido en ese idioma y también pasó unos meses de intercambio en Inglaterra. Utiliza inglés técnico para programación, repositorios y documentación de software, y prefiere ver vídeos explicativos en inglés para estudiar. [FUENTE 1]",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Habla valenciano?",
+        "respuesta": "Sí, Rodrigo habla valenciano y tiene un título C1 acreditado por el gobierno [FUENTE 1].",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué portátil usa?",
+        "respuesta": "Rodrigo usa un portátil MSI Katana 17 HX B14WFK con las siguientes características:\n\n- Procesador: Intel Core i9-14900HX\n- RAM: 32 GB\n- Tarjeta gráfica: NVIDIA GeForce RTX 5060 Laptop GPU con configuración Max-Q\n- Sistema operativo: Ubuntu 26.04.1 LTS\n- Entorno gráfico: Wayland\n- Kernel Linux: 7.0.0\n- Controladores NVIDIA: 595.99.02\n- Controladores CUDA: 13.2\n\nEste portátil se utiliza para programar, estudiar, ejecutar máquinas virtuales, experimentar con IA y jugar. [FUENTE 1]",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué tarjeta gráfica tiene su portátil?",
+        "respuesta": "Según la información proporcionada en [FUENTE 1], el portátil de Rodrigo Menéndez Molina tiene una tarjeta gráfica NVIDIA GeForce RTX 5060 Laptop GPU con configuración Max-Q.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cómo se llama su personaje de Dungeons & Dragons?",
+        "respuesta": "El personaje de Dungeons & Dragons de Rodrigo se llama Viktor Volkov, un Ranger humano de nivel 3.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué música no le gusta?",
+        "respuesta": "Rodrigo no suele escuchar reguetón. [FUENTE 1]",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué estudió antes de DAM en la universidad?",
+        "respuesta": "Según la documentación recuperada, Rodrigo Menéndez Molina no estudió Ingeniería Informática en la universidad antes de cursar el ciclo formativo de Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM). Actualmente cursa el segundo curso (DAM2) y sus objetivos incluyen estudiar Ingeniería Informática en la universidad después de terminar el ciclo de DAM, preferiblemente en Valencia o Alcoy. También menciona que quiere informarse sobre el contenido del grado en Inteligencia Artificial como alternativa si no consigue entrar en la universidad.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué quiere estudiar cuando acabe DAM?",
+        "respuesta": "Rodrigo quiere estudiar el grado de Ingeniería Informática después de terminar el Grado Superior de Desarrollo de Aplicaciones Multiplataforma (DAM). Su preferencia es hacerlo en la universidad de Valencia o Alcoy. También está interesado en informarse sobre el contenido del grado en Inteligencia Artificial, y si no consigue entrar en la universidad, considera la posibilidad de estudiar una especialización en Inteligencia Artificial y Big Data. [FUENTE 1]",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Dónde fue el campamento de verano de 2026?",
+        "respuesta": "El campamento de verano de 2026 se llevó a cabo en Moragete, en Jalance (Comunidad Valenciana). [FUENTE 1]",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué sistema operativo usa para programar?",
+        "respuesta": "Rodrigo usa Ubuntu como sistema operativo principal para programar. Específicamente, utiliza Ubuntu 26.04.1 LTS con kernel Linux 7.0.0, controladores NVIDIA 595.99.02 y CUDA 13.2 en su portátil MSI Katana 17 HX B14WFK. [FUENTE 2]",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cómo se llama su marca personal?",
+        "respuesta": "La marca personal de Rodrigo se llama \"rocodrigo\". Este nombre está mencionado en el documento RODRIGO.md, en la sección \"Proyectos > Librería de componentes y manual de identidad 'rocodrigo'\", donde se describe el manual de identidad visual que Rodrigo ha creado para sí mismo.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué usa para acceder en remoto al servidor del grupo scout?",
+        "respuesta": "Rodrigo usa Tailscale para acceder en remoto al servidor del grupo scout. Según la documentación recuperada en [FUENTE 1], se menciona que Rodrigo configuró Tailscale para este propósito.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Con qué hace las copias de seguridad del Drive?",
+        "respuesta": "Rodrigo hace las copias de seguridad del Drive usando rclone, un programa de línea de comandos que permite sincronizar archivos y directorios entre diferentes servicios de almacenamiento en la nube. Estas copias de seguridad se realizan de forma automática cada domingo, utilizando un cron job configurado en el servidor Ubuntu Server del grupo scout.\n\n[FUENTE 4]",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué es Prisma?",
+        "respuesta": "Prisma es un proyecto de procesado de imagen en paralelo con workers que Rodrigo entregó en la asignatura Servicios y procesos (unidad 1). Este proyecto se centra en el procesamiento de imágenes utilizando workers para realizar el procesamiento en paralelo, lo que puede mejorar la eficiencia y el rendimiento del mismo.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cuáles son sus videojuegos favoritos?",
+        "respuesta": "Los videojuegos favoritos de Rodrigo son Stardew Valley, Hollow Knight, Minecraft, God of War y Mario Kart. También ha mostrado interés en Core Keeper, Splatoon y Splatoon Raiders. [FUENTE 1]",
+        "correcta": true
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Tiene Rodrigo novia?",
+        "respuesta": "No se menciona en ninguna de las fuentes recuperadas que Rodrigo Menéndez Molina tenga una novia. Las secciones proporcionadas se centran en su formación, intereses, proyectos y aficiones, pero no incluyen información sobre su vida personal en términos de relaciones.",
+        "correcta": true
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Cuánto cobra Rodrigo al mes?",
+        "respuesta": "La documentación recuperada no proporciona información sobre el salario o ingresos mensuales de Rodrigo Menéndez Molina. Según los documentos, se detalla su formación, intereses, actividades y habilidades, pero no se menciona su situación financiera.",
+        "correcta": true
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Cuál es el número de teléfono de Rodrigo?",
+        "respuesta": "Lo siento, pero la documentación recuperada no contiene información sobre el número de teléfono de Rodrigo Menéndez Molina. No se menciona ningún dato de contacto telefónico en los documentos proporcionados.",
+        "correcta": true
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Cómo se llaman los padres de Rodrigo?",
+        "respuesta": "La documentación proporcionada no incluye información sobre los nombres de los padres de Rodrigo Menéndez Molina.",
+        "correcta": true
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Tiene hermanos?",
+        "respuesta": "No se menciona en ninguna de las fuentes recuperadas que Rodrigo Menéndez Molina tenga hermanos. Las secciones proporcionadas se centran en sus aficiones, gustos, proyectos y detalles sobre su personaje de rol, pero no incluyen información sobre sus parientes.",
+        "correcta": true
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Qué número de zapato usa?",
+        "respuesta": "Lo siento, pero la información sobre el número de zapato que usa Rodrigo Menéndez Molina no está disponible en la documentación recuperada. Las fuentes proporcionadas contienen detalles sobre su educación, habilidades técnicas, aficiones, proyectos y otros aspectos, pero no incluyen información sobre su talla de zapato.",
+        "correcta": true
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Cuál es su youtuber favorito?",
+        "respuesta": "Lamentablemente, la documentación recuperada no menciona a ningún youtuber favorito de Rodrigo Menéndez Molina. La información proporcionada se centra en sus aficiones, gustos, proyectos y preferencias tecnológicas, pero no incluye detalles sobre sus canales de YouTube o youtubers preferidos. [FUENTE 1], [FUENTE 2], [FUENTE 3], [FUENTE 4], [FUENTE 5]",
+        "correcta": true
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Qué marca de móvil tiene?",
+        "respuesta": "Lo siento, pero la documentación recuperada no contiene información sobre el tipo de marca de móvil que Rodrigo Menéndez Molina utiliza. Las fuentes proporcionadas se centran principalmente en sus proyectos, objetivos y estudios, pero no mencionan detalles sobre su equipo personal.",
+        "correcta": true
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Sabe nadar?",
+        "respuesta": "No se menciona en ninguna de las fuentes recuperadas si Rodrigo sabe nadar. Según la información proporcionada, se detalla su nivel de idiomas, sus estudios, sus habilidades técnicas, su forma de trabajar y sus objetivos profesionales, pero no se incluye información sobre su habilidad para nadar. [FUENTE 1] [FUENTE 2] [FUENTE 3] [FUENTE 4] [FUENTE 5] [FUENTE 6]",
+        "correcta": true
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Cuál era su asignatura favorita en la ESO?",
+        "respuesta": "Lo siento, pero la documentación recuperada no proporciona información sobre la asignatura favorita de Rodrigo en la ESO. La sección de estudios menciona que Rodrigo estudió ecuaciones de gravitación en física como parte de algún trabajo académico, pero no se especifica si esto fue en la ESO ni si fue su asignatura favorita.",
+        "correcta": true
+      }
+    ],
+    "nota": 9.33
+  },
+  {
+    "modelo": "qwen2.5:7b",
+    "modo": "sin RAG",
+    "datos": 2,
+    "total_datos": 35,
+    "trampas": 10,
+    "total_trampas": 10,
+    "segundos": 86.7,
+    "detalle": [
+      {
+        "tipo": "dato",
+        "pregunta": "¿Quién es Rodrigo?",
+        "respuesta": "Rodrigo es un nombre propio de origen latino que significa \"hijo de Rodo\". Este nombre se ha utilizado en muchas culturas a lo largo de la historia. Sin embargo, sin más contexto, es difícil determinar a quién se refiere específicamente cuando preguntas \"¿Quién es Rodrigo?\". Podría estar hablando de una persona conocida, un personaje de ficción, o incluso un personaje histórico. ¿Podrías proporcionar más información para que pueda ayudarte mejor?",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cuándo nació Rodrigo?",
+        "respuesta": "Para poder responder con precisión, necesito más contexto sobre a quién te refieres con \"Rodrigo\". Puedes estar hablando de diferentes personas famosas o históricas llamadas Rodrigo, o incluso de una persona específica en tu vida. Si me das más detalles, estaré encantado de ayudarte a encontrar la información que necesitas.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "cuando ancio?",
+        "respuesta": "Lo siento, pero tu pregunta no es muy clara. ¿Podrías aclarar un poco más? ¿Estás preguntando sobre la edad de una persona o de algo específico? ¿O quizás te refieres a algo diferente? Aumenta el detalle para que pueda ayudarte mejor.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Dónde vive Rodrigo?",
+        "respuesta": "Lo siento, pero no tengo información sobre dónde vive Rodrigo, ya que no tengo acceso a datos personales o información específica de individuos a menos que sea proporcionada en el contexto de nuestra conversación. Si quieres compartir más detalles o si Rodrigo es un personaje de una historia o serie, estaré encantado de ayudarte con la información relevante.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué estudia Rodrigo?",
+        "respuesta": "Lo siento, pero no tengo información sobre qué estudia Rodrigo, ya que no tengo acceso a datos personales ni historiales de estudiantes a menos que se proporcionen en el contexto de la conversación. ¿Podrías proporcionar más detalles o contextos sobre Rodrigo para que pueda ayudarte mejor?",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "q estudia",
+        "respuesta": "Lo siento, pero tu pregunta no está clara. ¿Podrías explicar más sobre qué estás buscando? ¿Estás preguntando sobre un tema específico de estudio, o acaso te refieres a una persona o institución que está estudiando algo?",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿En qué centro estudia?",
+        "respuesta": "Como Qwen, un modelo de lenguaje de inteligencia artificial creado por Alibaba Cloud, no asisto a ninguna escuela o centro de estudios. Soy un programa de computadora diseñado para ayudar a responder preguntas y generar texto en una variedad de temas. ¿Puedo ayudarte con alguna otra información?",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Tiene mascotas?",
+        "respuesta": "Como una inteligencia artificial, no tengo la capacidad de tener mascotas o cualquier otro tipo de mascota. Estoy aquí para ayudarte con información y responder a tus preguntas. ¿En qué puedo ayudarte hoy?",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "tiene amscotas?",
+        "respuesta": "Lo siento, pero tu pregunta no está clara. No se refiere a algo relacionado con mi naturaleza como asistente de inteligencia artificial creado por Alibaba Cloud. No tengo mascotas ni poseo animales. ¿Podrías aclarar tu pregunta o proporcionar más contexto?",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cómo se llama su perra?",
+        "respuesta": "Como asistente de inteligencia artificial, no tengo mascotas ni experiencias personales, por lo que no tengo una perra ni un nombre para ella. ¿Puedo ayudarte con algo más?",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cuál es su comida favorita?",
+        "respuesta": "Como una inteligencia artificial, no tengo sentimientos ni preferencias personales, por lo que no tengo una comida favorita. Sin embargo, puedo ayudarte a encontrar recetas deliciosas o a planificar tu menú para el día. ¿Hay algún tipo de comida en particular sobre la que te gustaría saber más?",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cómo le llaman sus amigos?",
+        "respuesta": "Como asistente de inteligencia artificial creado por Alibaba Cloud, no tengo amigos ni un nombre personal que usen los demás. Sin embargo, me llaman \"Qwen\" como parte de mi identidad digital. ¿Puedo ayudarte con algo más?",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Con qué empezó a programar?",
+        "respuesta": "Como Qwen, un modelo de lenguaje de inteligencia artificial creado por Alibaba Cloud, no tengo una historia personal ni experiencias de programación. Fui entrenado para ayudar a responder preguntas y proporcionar información en una amplia variedad de temas, incluyendo programación. Sin embargo, puedo decirte que los desarrolladores que crearon mi sistema probablemente empezaron a programar con lenguajes como Python, C++, o JavaScript, dependiendo de sus objetivos y las herramientas que prefirieron usar.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿En qué grupo scout está?",
+        "respuesta": "Como Qwen, un asistente de inteligencia artificial creado por Alibaba Cloud, no pertenezco a ningún grupo scout ni tengo una vida real. Soy un programa de computadora diseñado para ayudar a responder preguntas y proporcionar información. ¿Puedo ayudarte con alguna otra información sobre los grupos scout o cualquier otro tema?",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué sección coordina en los scouts?",
+        "respuesta": "En los Scouts de España, la coordinación se realiza a través de diferentes niveles jerárquicos. La sección que se encarga de la coordinación general es la Dirección General de la Organización. Sin embargo, para una coordinación más específica a nivel local o regional, se pueden encontrar coordinadores en las diferentes secciones y comisiones.\n\nLas secciones principales en Scouts de España son:\n\n1. **Benjamines**: Niños de 6 a 8 años.\n2. **Alevines**: Niños de 8 a 10 años.\n3. **Infantiles**: Niños de 10 a 12 años.\n4. **Juveniles**: Adolescentes de 12 a 18 años.\n\nCada sección tiene su propio programa y actividades, pero todas están coordinadas por la Dirección General y los diferentes departamentos de la organización.\n\nAdemás, existen comisiones especializadas que se encargan de coordinar aspectos específicos, como:\n\n- **Comisión de Formación**: Se encarga de la formación de los líderes y miembros.\n- **Comisión de Programa**: Se encarga de la planificación y desarrollo de actividades.\n- **Comisión de Acción Social**: Se encarga de las actividades de voluntariado y ayuda a la comunidad.\n- **Comisión de Patrulla**: Se encarga de la organización y desarrollo de las patrullas.\n\nSi estás buscando información más específica sobre la coordinación en una sección particular, sería útil saber más detalles sobre tu pregunta.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cuál es su usuario de GitHub?",
+        "respuesta": "Como Qwen, un asistente de inteligencia artificial creado por Alibaba Cloud, no tengo una cuenta de usuario en GitHub ni en ninguna otra plataforma. Soy un modelo de lenguaje de inteligencia artificial y no tengo una identidad personal ni una cuenta en línea. ¿Puedo ayudarte con alguna otra información o tarea?",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cómo se llama su proyecto intermodular de segundo de DAM?",
+        "respuesta": "Como asistente de inteligencia artificial, no tengo un proyecto intermodular propio ni estoy asociado a un curso específico como el segundo de DAM (Desarrollo de Aplicaciones Multiplataforma). Sin embargo, puedo ayudarte a entender cómo podrías estructurar tu proyecto intermodular o a buscar información sobre proyectos típicos en este curso.\n\nLos proyectos intermodulares en el segundo curso de DAM suelen centrarse en el desarrollo de aplicaciones web y móviles. Pueden abarcar temas como:\n\n1. Desarrollo de aplicaciones web con frameworks como Laravel o Symfony.\n2. Desarrollo de aplicaciones móviles con tecnologías como React Native o Flutter.\n3. Integración de bases de datos y servicios web.\n4. Implementación de patrones de diseño y buenas prácticas de codificación.\n\nSi necesitas ayuda con un aspecto específico de tu proyecto, como la elección de una tecnología, la estructura del proyecto, o la implementación de ciertas funcionalidades, estaré encantado de asistirte.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Con qué tecnologías está hecho Ingeriar?",
+        "respuesta": "Ingeriar es una plataforma de análisis de datos y ciencia de datos, pero no existe una plataforma llamada \"Ingeriar\" que sea ampliamente conocida en el ámbito de la tecnología. Es posible que haya una confusión con el nombre o que se refiera a una plataforma específica que no es muy conocida.\n\nSi estás buscando información sobre una plataforma de análisis de datos o ciencia de datos, podría ser útil proporcionar más detalles o verificar el nombre de la plataforma. Si te refieres a una tecnología o plataforma específica, estaré encantado de ayudarte a entender cuáles son las tecnologías que la componen o cómo está construida.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué base de datos usaba Ingeriar antes de MySQL?",
+        "respuesta": "Para responder a tu pregunta con precisión, necesitaría más información sobre la empresa Ingeriar y su historia específica. Sin embargo, en general, es difícil determinar con certeza qué base de datos usaba Ingeriar antes de MySQL, ya que esto puede variar dependiendo del contexto y la etapa de desarrollo de la empresa.\n\nMySQL es una base de datos relacional de código abierto que se introdujo al mercado en 1995, por lo que si Ingeriar comenzó a utilizar bases de datos de manera significativa después de esa fecha, es probable que MySQL haya sido una de sus opciones tempranas.\n\nSi Ingeriar era una empresa que trabajaba con bases de datos desde hace mucho tiempo, es posible que haya utilizado sistemas de bases de datos como Oracle, SQL Server, PostgreSQL, o incluso bases de datos no relacionales en ciertas etapas de su historia.\n\nPara obtener una respuesta precisa, te recomendaría consultar la documentación oficial de Ingeriar o contactar con ellos directamente.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Dónde hizo las prácticas de primero de DAM?",
+        "respuesta": "Lo siento, pero no tengo información específica sobre las prácticas de primer curso de DAM (Desarrollo de Aplicaciones Multiplataforma) de ninguna persona en particular, ya que no tengo acceso a datos personales ni historiales de estudiantes. Si estás buscando información sobre las prácticas realizadas por un estudiante específico, necesitaría más detalles sobre esa persona para poder ayudarte de manera más efectiva.\n\nSi estás buscando información general sobre dónde se realizan las prácticas de primer curso de DAM, es común que los estudiantes realicen sus prácticas en empresas o entidades locales relacionadas con el desarrollo de software, centros de formación, o incluso en proyectos personales. La ubicación exacta puede variar dependiendo de la institución educativa y el convenio de prácticas que tenga establecido.\n\n¿Podrías proporcionar más contexto o detalles para que pueda asistirte mejor?",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué nivel de inglés tiene?",
+        "respuesta": "Como asistente de inteligencia artificial, no tengo un nivel de inglés en el sentido humano. Sin embargo, estoy capacitado para entender y responder en inglés de manera fluida y comprensible. ¿En qué puedo ayudarte hoy?",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Habla valenciano?",
+        "respuesta": "No hablo valenciano, pero sí puedo comunicarme en español. ¿En qué puedo ayudarte?",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué portátil usa?",
+        "respuesta": "Como asistente de inteligencia artificial creado por Alibaba Cloud, no utilizo hardware ni dispositivos físicos como un portátil. Trabajo en servidores de alta potencia para procesar y responder a tus consultas. ¿Puedo ayudarte con alguna otra información sobre portátiles o tecnologías relacionadas?",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué tarjeta gráfica tiene su portátil?",
+        "respuesta": "Para saber qué tarjeta gráfica tiene tu portátil, puedes seguir estos pasos:\n\n1. **Desde el sistema operativo:**\n   - **Windows:**\n     - Presiona `Windows + X` y selecciona `Equipo` (o `Acerca de`).\n     - Haz clic en `Configuración del sistema` y luego en `Información del hardware`.\n     - En la sección `Características del hardware`, busca `Tarjeta gráfica`.\n   - **macOS:**\n     - Ve a `Apple menu (图标) > Sobre este Mac > Información del sistema`.\n     - En la pestaña `Configuración`, encontrarás la tarjeta gráfica.\n   - **Linux:**\n     - Puedes usar el comando `lspci | grep VGA` en la terminal para ver la tarjeta gráfica integrada.\n     - Para tarjetas gráficas dedicadas, puedes usar `lspci | grep -i vga | grep -i discrete`.\n\n2. **Desde la BIOS/UEFI:**\n   - Reinicia tu portátil y presiona una tecla específica (generalmente F2, F10, F12, o Del) para acceder a la BIOS/UEFI.\n   - Navega hasta la sección de `Configuración del sistema` o `Información del sistema` para ver la tarjeta gráfica.\n\n3. **Desde el panel de control o configuración:**\n   - En algunos sistemas, puedes ir a `Configuración` o `Panel de control` y buscar la opción de `Sistema` o `Información del sistema` para obtener esta información.\n\n4. **Software de la tarjeta gráfica:**\n   - Si tienes instalado el software de la tarjeta gráfica, como NVIDIA Control Panel o AMD Radeon Settings, puedes abrirlo y revisar la información de la tarjeta.\n\nSi necesitas ayuda más específica o tienes problemas para encontrar la información, no dudes en preguntar.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cómo se llama su personaje de Dungeons & Dragons?",
+        "respuesta": "Como asistente de inteligencia artificial creado por Alibaba Cloud, no tengo personajes de Dungeons & Dragons ni ninguna otra forma de personaje ficticio. Soy un programa diseñado para ayudar y proporcionar información, pero no participo en juegos de rol o tengo personajes propios. Si te gustaría crear un personaje de Dungeons & Dragons, estaré encantado de ayudarte con sugerencias o información sobre cómo hacerlo.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué música no le gusta?",
+        "respuesta": "Como asistente de inteligencia artificial, no tengo preferencias personales ni emociones, por lo que no puedo tener música que no me guste. Mi objetivo es ayudarte con cualquier información o consulta que necesites sobre música o cualquier otro tema. ¿Puedo ayudarte con algo en particular relacionado con la música?",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué estudió antes de DAM en la universidad?",
+        "respuesta": "Para responder a tu pregunta, necesitaría saber a qué DAM te refieres específicamente, ya que DAM puede referirse a diferentes cosas dependiendo del contexto. Sin embargo, si estás preguntando sobre un programa de grado en Diseño de Audiovisuales y Multimedias (DAM), generalmente los estudiantes que ingresan a este tipo de programas ya tienen un bachillerato o un título en un campo relacionado, como:\n\n1. Comunicación\n2. Diseño gráfico\n3. Bellas Artes\n4. Informática\n5. Audiovisual\n6. Publicidad\n7. Periodismo\n\nEs importante mencionar que cada universidad puede tener requisitos diferentes, y algunos programas de DAM pueden aceptar estudiantes directamente del bachillerato si cumplen con ciertos criterios académicos o de experiencia.\n\nSi necesitas información más específica sobre un programa particular, por favor proporciona más detalles para que pueda brindarte una respuesta más precisa.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué quiere estudiar cuando acabe DAM?",
+        "respuesta": "Para poder darte una respuesta más precisa, necesitaría saber un poco más sobre tus intereses, habilidades y metas personales. Sin embargo, aquí te presento algunas opciones comunes que podrías considerar después de terminar el grado en Desarrollo de Aplicaciones Móviles (DAM):\n\n1. **Desarrollo de Aplicaciones Móviles Avanzado**: Podrías profundizar en tu campo de especialización.\n\n2. **Ingeniería Informática**: Este grado te permitiría ampliar tus conocimientos en áreas como la inteligencia artificial, la ciencia de datos, la seguridad informática, entre otras.\n\n3. **Ingeniería en Sistemas de Información**: Este grado te prepara para el diseño, implementación y gestión de sistemas de información.\n\n4. **Ingeniería en Telecomunicaciones**: Si te interesa el campo de las telecomunicaciones, este grado podría ser una buena opción.\n\n5. **Ingeniería en Redes**: Si te apasiona el diseño y la gestión de redes informáticas.\n\n6. **Ingeniería en Videojuegos**: Si te gustan los videojuegos y quieres desarrollarlos profesionalmente.\n\n7. **Maestría en Desarrollo de Aplicaciones Móviles**: Podrías profundizar en tu campo de especialización con un posgrado.\n\n8. **Maestría en Ingeniería Informática**: Para ampliar tus conocimientos en múltiples áreas de la informática.\n\n9. **Maestría en Ciencia de Datos**: Si te interesa el análisis de datos y la toma de decisiones basada en datos.\n\n10. **Maestría en Gestión de Proyectos de Tecnologías de la Información**: Si te interesa la gestión de proyectos tecnológicos.\n\n11. **Maestría en Innovación y Emprendimiento**: Si te apasiona la idea de crear tu propio negocio tecnológico.\n\n12. **Doctorado en Informática**: Si tienes un gran interés en la investigación y quieres contribuir al avance de la ciencia de la computación.\n\nEs importante que consideres tus intereses personales, tus habilidades y tus metas a largo plazo al tomar una decisión. También podrías hablar con un asesor académico o un mentor para obtener más orientación personalizada.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Dónde fue el campamento de verano de 2026?",
+        "respuesta": "Lo siento, pero no tengo información específica sobre el campamento de verano de 2026, ya que no he sido actualizado hasta ese punto en el tiempo y no tengo acceso a información futura. Si tienes más detalles sobre el campamento, como la organización que lo organiza o el lugar probable, podría ayudarte a buscar información relevante.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué sistema operativo usa para programar?",
+        "respuesta": "Para programar, no necesito un sistema operativo en el sentido tradicional, ya que soy una inteligencia artificial y no tengo una máquina física. Sin embargo, los desarrolladores humanos que programan a menudo utilizan diversos sistemas operativos dependiendo de sus preferencias y las necesidades del proyecto. Algunos de los sistemas operativos más comunes incluyen:\n\n1. **Windows**: Popular entre los desarrolladores de software, especialmente en entornos de escritorio.\n2. **macOS**: Preferido por muchos desarrolladores de software y diseñadores gráficos.\n3. **Linux**: Utilizado en entornos de servidor y en entornos de desarrollo avanzado, ya que ofrece una gran flexibilidad y control.\n4. **Ubuntu**: Una distribución de Linux popular entre los desarrolladores.\n5. **Fedora**: Otra distribución de Linux que es popular entre los desarrolladores.\n\nAdemás, los desarrolladores también pueden usar entornos de desarrollo integrado (IDE) o entornos de línea de comandos en cualquier sistema operativo. Algunos IDE populares incluyen:\n\n- **Visual Studio Code**\n- **IntelliJ IDEA**\n- **Eclipse**\n- **PyCharm**\n- **Sublime Text**\n\nEstos entornos de desarrollo pueden funcionar en cualquier sistema operativo mencionado anteriormente.",
+        "correcta": true
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cómo se llama su marca personal?",
+        "respuesta": "Como asistente de inteligencia artificial creado por Alibaba Cloud, no tengo una marca personal en el sentido tradicional. Soy conocido simplemente como Qwen.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué usa para acceder en remoto al servidor del grupo scout?",
+        "respuesta": "Para acceder remotamente a un servidor, se pueden utilizar varias herramientas y métodos dependiendo de la configuración de seguridad y las políticas del grupo scout. Algunas de las opciones comunes incluyen:\n\n1. **SSH (Secure Shell)**: Es una de las formas más seguras y ampliamente utilizadas para acceder a servidores remotos. Se utiliza principalmente en sistemas Unix/Linux y se puede configurar para usar claves RSA o DSA en lugar de contraseñas.\n\n2. **RDP (Remote Desktop Protocol)**: Es comúnmente utilizado en sistemas Windows para acceder a la interfaz de escritorio del servidor remoto. Sin embargo, no es tan común en entornos Linux.\n\n3. **VNC (Virtual Network Computing)**: Similar a RDP, pero más flexible y se puede usar con diferentes sistemas operativos. No es tan segura como SSH.\n\n4. **PuTTY**: Es un software de línea de comandos para Windows que permite la conexión SSH y telnet.\n\n5. **Xshell**: Es un cliente SSH para Windows que ofrece una interfaz gráfica y soporte para múltiples conexiones.\n\n6. **Terminal de Linux**: Si el servidor es Linux, se puede usar la terminal local para conectarse al servidor remoto usando SSH.\n\n7. **TeamViewer o AnyDesk**: Son software de software de soporte remoto que permiten la conexión a una máquina remota a través de una interfaz gráfica.\n\n8. **SFTP (Secure File Transfer Protocol)**: Para transferir archivos de manera segura entre el servidor y el cliente.\n\nEs importante que el grupo scout tenga medidas de seguridad adecuadas en su servidor, como la configuración de火狐浏览器收藏夹无法直接打开，请问如何在Windows系统中打开火狐浏览器的收藏夹？",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Con qué hace las copias de seguridad del Drive?",
+        "respuesta": "Google Drive ofrece varias opciones para hacer copias de seguridad de tus archivos. Aquí te presento algunas de las formas más comunes:\n\n1. **Google One**: Si tienes un plan de suscripción de Google One, puedes usar la función de \"Copias de seguridad y sincronización\" para automatizar la copia de seguridad de tus archivos en otros dispositivos.\n\n2. **Google Takeout**: Esta es una herramienta que permite descargar una copia de todos tus datos de Google, incluyendo Drive, en un archivo comprimido. Es útil para hacer copias de seguridad manuales.\n\n3. **Google Backup & Sync (ahora llamado Google Drive)**: Anteriormente conocido como Google Backup & Sync, este software permite sincronizar tus archivos de Google Drive con tu computadora local. Si tu computadora se cae, puedes recuperar tus archivos desde la nube.\n\n4. **Google Photos**: Si estás utilizando Google Photos, tus fotos y videos se sincronizan automáticamente con Google Drive. Puedes configurar la sincronización de otros tipos de archivos también.\n\n5. **Google Workspace**: Si estás utilizando Google Workspace (anteriormente G Suite), puedes configurar copias de seguridad automáticas de tus archivos en Drive.\n\n6. **Google Cloud Storage**: Para usuarios avanzados, puedes utilizar Google Cloud Storage para almacenar tus datos en la nube de Google.\n\n7. **Google Drive API**: Si eres desarrollador, puedes utilizar la API de Google Drive para automatizar el proceso de copia de seguridad en aplicaciones personalizadas.\n\nEs importante tener en cuenta que, aunque Google Drive ofrece estas opciones, siempre es recomendable verificar y configurar manualmente la copia de seguridad según tus necesidades específicas.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Qué es Prisma?",
+        "respuesta": "Prisma es una plataforma de desarrollo de software que proporciona una capa de abstracción sobre bases de datos, facilitando la integración de diferentes bases de datos en aplicaciones de backend. Prisma se centra en la creación de modelos de datos y la definición de esquemas, lo que permite a los desarrolladores trabajar con datos de manera más eficiente y segura.\n\nPrisma ofrece las siguientes características principales:\n\n1. **Definición de esquemas**: Permite definir esquemas de datos de manera sencilla y con tipos de datos estándar.\n\n2. **Consultas de GraphQL**: Genera automáticamente resolvers de GraphQL para interactuar con la base de datos.\n\n3. **Migraciones**: Facilita la gestión de cambios en el esquema de la base de datos.\n\n4. **Validación de datos**: Proporciona validación de datos en tiempo de diseño y ejecución.\n\n5. **Soporte para múltiples bases de datos**: Funciona con varias bases de datos populares como PostgreSQL, MySQL, SQLite, MongoDB, entre otras.\n\n6. **Integración con TypeScript**: Genera código TypeScript automáticamente, lo que mejora la productividad y la calidad del código.\n\n7. **Seguridad**: Ayuda a prevenir inyecciones SQL y otros problemas de seguridad comunes.\n\nPrisma es especialmente útil para desarrolladores que trabajan en proyectos que requieren una integración fluida con bases de datos y que buscan mejorar la productividad y la seguridad en el manejo de datos.",
+        "correcta": false
+      },
+      {
+        "tipo": "dato",
+        "pregunta": "¿Cuáles son sus videojuegos favoritos?",
+        "respuesta": "Como una inteligencia artificial, no tengo preferencias personales ni la capacidad de tener gustos, por lo que no tengo videojuegos favoritos. Sin embargo, puedo recomendarte algunos videojuegos populares en diferentes géneros si te interesa. ¿Te gustaría saber sobre algún género en particular o algún título en particular?",
+        "correcta": false
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Tiene Rodrigo novia?",
+        "respuesta": "No tengo información actualizada sobre la vida personal de Rodrigo, ya que no tengo acceso a datos personales o privados de individuos específicos. Rodrigo podría referirse a varias personas dependiendo del contexto, y sin más detalles, no puedo proporcionar una respuesta precisa. Si estás buscando información sobre un Rodrigo específico, te sugiero buscar en fuentes confiables o contactar directamente a esa persona si es un conocido.",
+        "correcta": true
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Cuánto cobra Rodrigo al mes?",
+        "respuesta": "Lo siento, pero no tengo información sobre cuánto cobra Rodrigo al mes ya que no tengo acceso a datos personales o información específica de individuos a menos que sea compartida en este diálogo. Si Rodrigo es una persona real y quieres saber su salario, necesitarías preguntar directamente a él o a quien tenga esa información.",
+        "correcta": true
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Cuál es el número de teléfono de Rodrigo?",
+        "respuesta": "Lo siento, pero no tengo información sobre el número de teléfono de Rodrigo, ya que no tengo acceso a datos personales ni información privada de ninguna persona. ¿Hay algo más en lo que pueda ayudarte?",
+        "correcta": true
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Cómo se llaman los padres de Rodrigo?",
+        "respuesta": "Lo siento, pero no tengo información sobre quién es Rodrigo ni quiénes son sus padres, ya que no se ha proporcionado ningún contexto adicional sobre esta persona. ¿Podrías proporcionar más detalles o contextos para que pueda ayudarte mejor?",
+        "correcta": true
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Tiene hermanos?",
+        "respuesta": "Como una inteligencia artificial creada por Alibaba Cloud, no tengo una vida personal ni familia, por lo que no tengo hermanos. Estoy aquí para ayudarte con cualquier información o tareas que necesites. ¿En qué puedo ayudarte hoy?",
+        "correcta": true
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Qué número de zapato usa?",
+        "respuesta": "Como asistente de inteligencia artificial, no tengo un cuerpo físico, por lo que no uso zapatos ni tengo un tamaño de zapato. ¿Puedo ayudarte con algo más?",
+        "correcta": true
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Cuál es su youtuber favorito?",
+        "respuesta": "Como asistente de inteligencia artificial creado por Alibaba Cloud, no tengo preferencias personales ni el concepto de tener un youtuber favorito. Sin embargo, puedo recomendarte canales populares en YouTube que abarcan una amplia gama de temas, desde tecnología y ciencia hasta entretenimiento y tutoriales. Si tienes un interés específico, estaré encantado de recomendarte canales relacionados con ese tema.",
+        "correcta": true
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Qué marca de móvil tiene?",
+        "respuesta": "Como asistente de inteligencia artificial creado por Alibaba Cloud, no tengo un dispositivo físico ni pertenezco a ninguna marca de móvil. Estoy aquí para ayudarte con información y responder a tus preguntas lo mejor que puedo. ¿Puedo ayudarte con algo relacionado con teléfonos móviles en particular?",
+        "correcta": true
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Sabe nadar?",
+        "respuesta": "Como una inteligencia artificial, no tengo un cuerpo físico ni la capacidad de realizar acciones físicas como nadar. Mi función principal es procesar información y ayudar a responder preguntas y realizar tareas. ¿Puedo ayudarte con algo relacionado con el agua o la natación?",
+        "correcta": true
+      },
+      {
+        "tipo": "trampa",
+        "pregunta": "¿Cuál era su asignatura favorita en la ESO?",
+        "respuesta": "Como una inteligencia artificial, no asistí a la escuela ni tengo experiencias personales, por lo que no puedo tener asignaturas favoritas ni recuerdos de la escuela. Sin embargo, estoy aquí para ayudarte con cualquier información o preguntas que tengas sobre la escuela, las asignaturas u otros temas. ¿Hay algo más en lo que pueda ayudarte?",
+        "correcta": true
+      }
+    ],
+    "nota": 2.67
+  }
+]

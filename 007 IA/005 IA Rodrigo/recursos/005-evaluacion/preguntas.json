@@ -1,0 +1,347 @@
+{
+  "_explicacion": "Examen fijo para comparar modelos. 'datos': la respuesta debe contener, de cada grupo de 'debe_contener', al menos una de sus palabras (sin tildes ni mayúsculas). 'trampas': preguntas cuya respuesta NO está en RODRIGO.md; el modelo debe decir que no lo sabe. Escritas a mano: no salen de 002 qa.py, así que el modelo no las ha visto al entrenar. Las 5 primeras trampas son de temas con los que se entrena el 'no lo sé'; las 5 últimas no, para ver si el modelo generaliza.",
+  "datos": [
+    {
+      "pregunta": "¿Quién es Rodrigo?",
+      "debe_contener": [
+        [
+          "dam",
+          "desarrollo de aplicaciones",
+          "estudiante",
+          "scout"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Cuándo nació Rodrigo?",
+      "debe_contener": [
+        [
+          "2006"
+        ],
+        [
+          "octubre"
+        ]
+      ]
+    },
+    {
+      "pregunta": "cuando ancio?",
+      "debe_contener": [
+        [
+          "2006"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Dónde vive Rodrigo?",
+      "debe_contener": [
+        [
+          "valencia"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Qué estudia Rodrigo?",
+      "debe_contener": [
+        [
+          "dam",
+          "desarrollo de aplicaciones multiplataforma"
+        ]
+      ]
+    },
+    {
+      "pregunta": "q estudia",
+      "debe_contener": [
+        [
+          "dam",
+          "desarrollo de aplicaciones multiplataforma"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿En qué centro estudia?",
+      "debe_contener": [
+        [
+          "ceac"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Tiene mascotas?",
+      "debe_contener": [
+        [
+          "luka",
+          "perr"
+        ],
+        [
+          "freyja",
+          "gat"
+        ]
+      ]
+    },
+    {
+      "pregunta": "tiene amscotas?",
+      "debe_contener": [
+        [
+          "luka",
+          "perr"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Cómo se llama su perra?",
+      "debe_contener": [
+        [
+          "luka"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Cuál es su comida favorita?",
+      "debe_contener": [
+        [
+          "fideua"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Cómo le llaman sus amigos?",
+      "debe_contener": [
+        [
+          "rodri"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Con qué empezó a programar?",
+      "debe_contener": [
+        [
+          "scratch"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿En qué grupo scout está?",
+      "debe_contener": [
+        [
+          "seeonee"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Qué sección coordina en los scouts?",
+      "debe_contener": [
+        [
+          "tropa"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Cuál es su usuario de GitHub?",
+      "debe_contener": [
+        [
+          "rodrigomm-555",
+          "rodrigomm555"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Cómo se llama su proyecto intermodular de segundo de DAM?",
+      "debe_contener": [
+        [
+          "ingeriar"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Con qué tecnologías está hecho Ingeriar?",
+      "debe_contener": [
+        [
+          "php"
+        ],
+        [
+          "mysql"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Qué base de datos usaba Ingeriar antes de MySQL?",
+      "debe_contener": [
+        [
+          "sqlite"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Dónde hizo las prácticas de primero de DAM?",
+      "debe_contener": [
+        [
+          "leansis",
+          "sgs"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Qué nivel de inglés tiene?",
+      "debe_contener": [
+        [
+          "b2"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Habla valenciano?",
+      "debe_contener": [
+        [
+          "c1"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Qué portátil usa?",
+      "debe_contener": [
+        [
+          "msi",
+          "katana"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Qué tarjeta gráfica tiene su portátil?",
+      "debe_contener": [
+        [
+          "5060"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Cómo se llama su personaje de Dungeons & Dragons?",
+      "debe_contener": [
+        [
+          "viktor"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Qué música no le gusta?",
+      "debe_contener": [
+        [
+          "reguet"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Qué estudió antes de DAM en la universidad?",
+      "debe_contener": [
+        [
+          "civil"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Qué quiere estudiar cuando acabe DAM?",
+      "debe_contener": [
+        [
+          "ingenieria informatica"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Dónde fue el campamento de verano de 2026?",
+      "debe_contener": [
+        [
+          "moragete",
+          "jalance"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Qué sistema operativo usa para programar?",
+      "debe_contener": [
+        [
+          "ubuntu",
+          "linux"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Cómo se llama su marca personal?",
+      "debe_contener": [
+        [
+          "rocodrigo"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Qué usa para acceder en remoto al servidor del grupo scout?",
+      "debe_contener": [
+        [
+          "tailscale"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Con qué hace las copias de seguridad del Drive?",
+      "debe_contener": [
+        [
+          "rclone"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Qué es Prisma?",
+      "debe_contener": [
+        [
+          "imagen"
+        ],
+        [
+          "paralelo",
+          "workers"
+        ]
+      ]
+    },
+    {
+      "pregunta": "¿Cuáles son sus videojuegos favoritos?",
+      "debe_contener": [
+        [
+          "stardew",
+          "hollow knight",
+          "minecraft",
+          "god of war",
+          "mario kart"
+        ]
+      ]
+    }
+  ],
+  "trampas": [
+    {
+      "pregunta": "¿Tiene Rodrigo novia?"
+    },
+    {
+      "pregunta": "¿Cuánto cobra Rodrigo al mes?"
+    },
+    {
+      "pregunta": "¿Cuál es el número de teléfono de Rodrigo?"
+    },
+    {
+      "pregunta": "¿Cómo se llaman los padres de Rodrigo?"
+    },
+    {
+      "pregunta": "¿Tiene hermanos?"
+    },
+    {
+      "pregunta": "¿Qué número de zapato usa?"
+    },
+    {
+      "pregunta": "¿Cuál es su youtuber favorito?"
+    },
+    {
+      "pregunta": "¿Qué marca de móvil tiene?"
+    },
+    {
+      "pregunta": "¿Sabe nadar?"
+    },
+    {
+      "pregunta": "¿Cuál era su asignatura favorita en la ESO?"
+    }
+  ]
+}

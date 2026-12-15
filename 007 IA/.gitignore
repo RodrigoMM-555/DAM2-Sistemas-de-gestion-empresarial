@@ -1,0 +1,4 @@
+# Entornos de Python compartidos por los proyectos de IA (varios GB).
+.venv/
+.venv-rag/
+__pycache__/

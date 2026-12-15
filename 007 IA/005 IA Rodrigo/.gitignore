@@ -1,6 +1,19 @@
+# Entornos de Python (se recrean con "000 entorno.sh" y "000 entornorag.sh").
 .venv/
 .venv-rag/
-herramientas/
-recursos/003-modelos/
-recursos/004-rag/
 __pycache__/
+*.pyc
+
+# llama.cpp (se clona y compila solo desde "003 afinar.py").
+herramientas/
+
+# Modelos descargados, checkpoints, modelos fusionados y GGUF (decenas de GB).
+recursos/003-modelos/
+*.gguf
+*.safetensors
+
+# Base de datos vectorial de ChromaDB (se regenera con "004 rag.py").
+recursos/004-rag/
+
+# Temporales.
+*.tmp
