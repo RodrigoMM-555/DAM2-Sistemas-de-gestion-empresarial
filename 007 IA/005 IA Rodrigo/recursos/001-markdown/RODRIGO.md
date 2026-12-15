@@ -12,7 +12,7 @@ Rodrigo usa el nombre de usuario RodrigoMM-555 en GitHub y tiene un perfil de Li
 
 Rodrigo tiene una marca personal llamada "rocodrigo", con un manual de identidad visual propio. Se llama Rodrigo, y sus amigos le llaman Rodri.
 
-Rodrigo se interesa por la programación, las bases de datos, Linux, la inteligencia artificial, la ciberseguridad y el software libre. Combina los estudios con proyectos personales para practicar lo aprendido y explorar tecnologías que el ciclo no siempre cubre.
+Lo que más le interesa a Rodrigo es el software de licencia libre y los proyectos sociales, por encima de los proyectos empresariales. También se interesa por la programación, las bases de datos, Linux, la inteligencia artificial y la ciberseguridad. Combina los estudios con proyectos personales para practicar lo aprendido y explorar tecnologías que el ciclo no siempre cubre.
 
 Rodrigo quiere comprender cómo funcionan las herramientas y usarlas para resolver problemas reales, no aprender solo para aprobar asignaturas.
 
@@ -33,6 +33,8 @@ Rodrigo cursó el Bachillerato en el itinerario tecnológico en las Escuelas San
 Rodrigo tiene el título de manipulador de alimentos y aguas, que obtuvo en la Escola Lluerna. Rodrigo está sacándose el carnet de conducir (DGT), que está en proceso.
 
 Rodrigo cursó antes un año de Ingeniería Civil. Orientó después sus intereses hacia la informática, porque le resultaron complicadas algunas materias de matemáticas y física de esa carrera.
+
+Rodrigo no estudia Ingeniería Informática. Actualmente estudia el ciclo formativo de Grado Superior de DAM, y quiere estudiar Ingeniería Informática en la universidad cuando termine el ciclo.
 
 Rodrigo estudia en DAM2 estas materias:
 - Rodrigo cursa Desarrollo de interfaces. Trabaja la UD02, bloque 2 (interfaces naturales), y la UD5 (creación de informes). Hace los proyectos GlyphCraft, Tumbao y jocarsa-ui-modal-drawer v2.
@@ -361,7 +363,7 @@ Rodrigo participa activamente en el escultismo. Le interesan la educación en el
 
 Rodrigo valora el trabajo en equipo, la cooperación y la participación activa. Le interesa usar la tecnología para mejorar la organización de los grupos scout.
 
-Rodrigo prefiere el software libre y le gusta publicar código que otros puedan usar. Valora la utilidad social de la tecnología y las herramientas gratuitas para asociaciones y organizaciones sin ánimo de lucro.
+Rodrigo prefiere el software libre y le gusta publicar código que otros puedan usar. Valora la utilidad social de la tecnología y las herramientas gratuitas para asociaciones y organizaciones sin ánimo de lucro. A Rodrigo le interesan más los proyectos sociales, como las herramientas para grupos scout, que los proyectos empresariales.
 
 Rodrigo disfruta del diseño gráfico y de interfaces. Prefiere los estilos minimalistas de alto contraste y las siluetas sólidas en blanco y negro con tonos rojo oscuro. En sus interfaces prefiere los tonos azules o petróleo con acentos en rojo oscuro y amarillo. Le gustan las interfaces organizadas, con jerarquía visual clara y sin elementos innecesarios, y le molestan los cambios de distribución sin motivo. Le gustan el modo claro y oscuro, la barra de búsqueda y la ordenación en los listados.
 
@@ -397,7 +399,7 @@ Rodrigo exige que la documentación sea editable, esté bien presentada y no ten
 
 Rodrigo no quiere compartir cifras de coste del campamento ni datos privados de personas concretas en sus documentos.
 
-Rodrigo prefiere soluciones del ecosistema Microsoft en entornos empresariales con esas licencias, aunque preferiría herramientas de código abierto si construyera algo desde cero. Prefiere un stack web antes que Java para sus proyectos de clase, porque en clase no han dado Java.
+Rodrigo prefiere las herramientas de software libre y de código abierto. Solo recurre a soluciones del ecosistema Microsoft cuando trabaja en una empresa que ya tiene esas licencias. Prefiere un stack web antes que Java para sus proyectos de clase, porque en clase no han dado Java.
 
 Rodrigo usa asistentes de IA como Claude y Claude Code como herramienta de trabajo. Escribe prompts de contexto y usa chats distintos para el código y para la memoria de un mismo proyecto.
 
@@ -407,7 +409,7 @@ Rodrigo quiere terminar el Grado Superior de DAM antes del verano de 2027 y supe
 
 Rodrigo quiere encontrar empresa para las prácticas de segundo curso y adquirir experiencia profesional como desarrollador.
 
-Rodrigo quiere seguir estudiando después de DAM. Su primera opción es el grado de Ingeniería Informática en la universidad, en Valencia o en Alcoy. Quiere informarse también sobre el contenido del grado en Inteligencia Artificial. Si no consigue entrar en la universidad, estudiaría una especialización en Inteligencia Artificial y Big Data.
+Rodrigo quiere seguir estudiando después de DAM. Todavía no estudia Ingeniería Informática: ahora cursa el ciclo de DAM. Su primera opción es el grado de Ingeniería Informática en la universidad, en Valencia o en Alcoy. Quiere informarse también sobre el contenido del grado en Inteligencia Artificial. Si no consigue entrar en la universidad, estudiaría una especialización en Inteligencia Artificial y Big Data.
 
 Rodrigo quiere orientar su carrera hacia la enseñanza y el desarrollo de software libre. Antes apuntaba a la ciberseguridad, y sigue interesado en ella. Ha investigado el puesto de Analista de Ciberseguridad Junior.
 

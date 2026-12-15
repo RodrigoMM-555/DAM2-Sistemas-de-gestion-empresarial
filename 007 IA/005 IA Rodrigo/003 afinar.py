@@ -17,7 +17,7 @@ os.environ["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"
 
 import torch
 
-from datasets import Dataset
+from datasets import Dataset, concatenate_datasets
 
 from huggingface_hub import snapshot_download
 
@@ -107,6 +107,18 @@ PERFILES = [
         "rank": 32,
         "acumulacion": 16,
         "learning_rate": 5e-5
+    },
+    {
+        # Para datos personales: el modelo debe aprenderse
+        # los datos de memoria, así que se entrena con todas
+        # las preguntas, muchas épocas y más learning rate.
+        "nombre": "Memorizar datos (recomendado para datos personales)",
+        "epochs": 15,
+        "contexto": 1024,
+        "rank": 32,
+        "acumulacion": 2,
+        "learning_rate": 3e-4,
+        "memorizar": True
     }
 ]
 
@@ -553,6 +565,16 @@ def entrenar(
         "Qwen3-" in modelo_hf
     )
 
+    memorizar = perfil.get("memorizar", False)
+
+    if memorizar:
+        # Entrenar con TODAS las preguntas. La validación se hace
+        # sobre una parte de ellas solo para mostrar la evolución.
+        dataset["train"] = concatenate_datasets(
+            [dataset["train"], dataset["test"]]
+        )
+        print(f"Modo memorizar: entrenando con {len(dataset['train']):,} ejemplos")
+
     cuantizacion = BitsAndBytesConfig(
         load_in_4bit=True,
         bnb_4bit_quant_type="nf4",
@@ -644,7 +666,7 @@ def entrenar(
 
         save_total_limit=2,
 
-        load_best_model_at_end=True,
+        load_best_model_at_end=not memorizar,
         metric_for_best_model="eval_loss",
         greater_is_better=False,
 

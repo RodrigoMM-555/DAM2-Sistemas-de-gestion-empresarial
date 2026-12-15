@@ -1036,11 +1036,10 @@ def main():
 
     # Default action: create or update the index.
 
-    if args.index or not (
-        args.search or args.chat
-    ):
+    # Siempre se sincroniza el índice con el Markdown:
+    # los fragmentos que no han cambiado no se recalculan.
 
-        index_documents(collection)
+    index_documents(collection)
 
     if args.search:
 
