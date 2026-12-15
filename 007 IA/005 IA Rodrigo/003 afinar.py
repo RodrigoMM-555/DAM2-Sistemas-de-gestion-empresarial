@@ -594,6 +594,82 @@ def crear_collator(tokenizer):
 
 
 # ============================================================
+# PÉRDIDA SOLO SOBRE LA RESPUESTA
+# ============================================================
+
+class TrainerRespuestas(Trainer):
+    """
+    Calcula la pérdida solo en los tokens de la respuesta.
+
+    Transformers calcula los logits (151.936 valores por token, uno
+    por palabra del vocabulario) de TODAS las posiciones y después
+    descarta las del prompt. En un ejemplo RAG de unos 1.500 tokens
+    eso son más de 1 GB de VRAM para entrenar unos 50 tokens de
+    respuesta, y con 8 GB de VRAM no cabe. Aquí solo se pasa por
+    lm_head la parte que se entrena. El resultado es el mismo.
+    """
+
+    def compute_loss(
+        self,
+        model,
+        inputs,
+        return_outputs=False,
+        num_items_in_batch=None
+    ):
+
+        labels = inputs["labels"]
+
+        # PeftModel -> Qwen3ForCausalLM (con las capas LoRA dentro).
+        causal = (
+            model.get_base_model()
+            if hasattr(model, "get_base_model")
+            else model
+        )
+
+        dtype = (
+            torch.bfloat16
+            if self.args.bf16
+            else torch.float16
+        )
+
+        with torch.autocast("cuda", dtype=dtype):
+
+            ocultos = causal.model(
+                input_ids=inputs["input_ids"],
+                attention_mask=inputs["attention_mask"]
+            ).last_hidden_state
+
+            # El token t predice el t+1.
+            objetivo = labels[:, 1:]
+            mascara = objetivo != -100
+
+            logits = causal.lm_head(
+                ocultos[:, :-1][mascara]
+            )
+
+        perdida = torch.nn.functional.cross_entropy(
+            logits.float(),
+            objetivo[mascara],
+            reduction="sum"
+        )
+
+        # Misma normalización que Transformers: con acumulación de
+        # gradientes divide entre los tokens de todo el lote acumulado.
+        if (
+            num_items_in_batch is not None
+            and self.model_accepts_loss_kwargs
+        ):
+            perdida = perdida / num_items_in_batch
+        else:
+            perdida = perdida / mascara.sum().clamp(min=1)
+
+        if return_outputs:
+            return perdida, {"loss": perdida}
+
+        return perdida
+
+
+# ============================================================
 # ENTRENAMIENTO QLORA
 # ============================================================
 
@@ -743,6 +819,10 @@ def entrenar(
 
         report_to="none",
 
+        # Solo interesa la pérdida de validación (no se guardan
+        # las predicciones, que ocuparían mucha memoria).
+        prediction_loss_only=True,
+
         dataloader_num_workers=0,
 
         remove_unused_columns=False,
@@ -750,7 +830,7 @@ def entrenar(
         seed=SEMILLA
     )
 
-    trainer = Trainer(
+    trainer = TrainerRespuestas(
         model=modelo,
         args=argumentos,
         train_dataset=dataset["train"],
