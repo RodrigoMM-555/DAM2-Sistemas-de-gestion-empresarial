@@ -7,6 +7,7 @@ import json
 import random
 import shutil
 import hashlib
+import math
 import subprocess
 import time
 import psutil
@@ -136,7 +137,11 @@ PERFILES = [
         "rank": 64,
         "acumulacion": 16,
         "learning_rate": 1e-4,
-        "early_stopping": 2
+        # Evaluar y guardar checkpoint cada media época: si el
+        # entrenamiento se corta, se pierde como mucho media época.
+        "evaluaciones_por_epoca": 2,
+        # Parar tras 3 evaluaciones seguidas sin mejorar (1,5 épocas).
+        "early_stopping": 3
     }
 ]
 
@@ -774,6 +779,32 @@ def entrenar(
 
     modelo.print_trainable_parameters()
 
+    evaluaciones = perfil.get("evaluaciones_por_epoca", 1)
+
+    if evaluaciones > 1:
+
+        pasos_por_epoca = math.ceil(
+            len(dataset["train"]) / perfil["acumulacion"]
+        )
+
+        cada = max(1, pasos_por_epoca // evaluaciones)
+
+        print(f"Evaluación y checkpoint cada {cada} pasos")
+
+        estrategia = {
+            "save_strategy": "steps",
+            "eval_strategy": "steps",
+            "save_steps": cada,
+            "eval_steps": cada
+        }
+
+    else:
+
+        estrategia = {
+            "save_strategy": "epoch",
+            "eval_strategy": "epoch"
+        }
+
     argumentos = TrainingArguments(
 
         output_dir=str(checkpoints),
@@ -808,8 +839,7 @@ def entrenar(
 
         logging_steps=5,
 
-        save_strategy="epoch",
-        eval_strategy="epoch",
+        **estrategia,
 
         save_total_limit=2,
 
